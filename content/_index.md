@@ -5,7 +5,4 @@ draft: false
 ---
 
 
-**Wilkommen auf meiner Website :)**  
-**Schau dich ruhig um...**  
 
-**Hier gibt es meine aktuellen Posts:**  
